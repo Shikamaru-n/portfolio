@@ -50,9 +50,8 @@ export const experience: TimelineEntry[] = [
     type: "Projects",
     bullets: [
       "Built an Excel lead-scoring model that ranked 1,000 customers by likelihood to buy. The top 30% bought at 70.3%, 1.46 times the average.",
-      "Built a Streamlit app that estimates annual Lagos rent in naira from bedrooms, property type (9 options) and location (16 areas).",
     ],
-    tags: ["Excel", "Statistics", "Python", "Scikit-learn", "Streamlit"],
+    tags: ["Excel", "Statistics"],
   },
   {
     role: "SIWES Industrial Trainee",
