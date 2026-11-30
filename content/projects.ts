@@ -113,13 +113,13 @@ export const projects: Project[] = [
     language: "Python",
     featured: false,
     description:
-      "A web app that estimates the yearly rent of a Lagos property in Naira from bedrooms, property type (9 options) and area (16 options).",
+      "A Streamlit app that estimates a Lagos property's yearly rent from its type, area and bedrooms. Alongside the estimate, it shows a likely range and the median rent of similar listings. On 1,751 held-out home listings, the typical error is 24%.",
     bullets: [
-      "Trained a scikit-learn model on one-hot encoded property type and location",
-      "Saved the model and its feature columns with joblib so the app's inputs match the training data",
+      "Built a cleaning pipeline over 9,853 listings that reads property type and area from the site's own fields, covering 36 Lagos areas",
+      "Tested the model against a median baseline with cross-validation, and calibrated a price range that held 80.4% of real home rents",
     ],
-    tags: ["Python", "Scikit-learn", "Pandas", "NumPy", "Regression", "joblib", "Streamlit"],
-    fallbackStats: { stars: 0, forks: 0, updated: "2026-01-21" },
+    tags: ["Python", "Scikit-learn", "Pandas", "Streamlit", "pytest"],
+    fallbackStats: { stars: 0, forks: 0, updated: "2026-11-29" },
   },
   {
     repo: "ds-projects",
